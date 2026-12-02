@@ -1,4 +1,15 @@
 
+## [7.1.5](https://github.com/CloudTooling/wordpress/compare/v7.1.3.1...v7.1.5) (2026-12-02)
+
+### Dependency Updates
+
+* **deps:** Update dependency wordpress/wordpress to v7.1.4 ([785b035](https://github.com/CloudTooling/wordpress/commit/785b035f594f9fe013ff2fb55aae2e8ba9d5429e))
+
+* **deps:** Update dependency wordpress/wordpress to v7.1.5 ([7a32dc6](https://github.com/CloudTooling/wordpress/commit/7a32dc61d733b6e000ffae70456a3126675cd3f0))
+
+
+
+
 ## [7.1.3.1](https://github.com/CloudTooling/wordpress/compare/v7.1.3...v7.1.3.1) (2026-10-21)
 
 ### Dependency Updates
