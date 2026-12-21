@@ -1,4 +1,19 @@
 
+## [7.2.0](https://github.com/CloudTooling/wordpress/compare/v7.1.5...v7.2.0) (2026-12-21)
+
+### Bug Fixes
+
+* Correcting WordPress versioning scheme ([d962244](https://github.com/CloudTooling/wordpress/commit/d962244506df6aabee75595914a7171d05cc1439))
+
+
+
+### Dependency Updates
+
+* **deps:** Update dependency wordpress/wordpress to v7.2 ([2d918cc](https://github.com/CloudTooling/wordpress/commit/2d918ccf143e2adf09520a39037e09325f32099b))
+
+
+
+
 ## [7.1.5](https://github.com/CloudTooling/wordpress/compare/v7.1.3.1...v7.1.5) (2026-12-02)
 
 ### Dependency Updates
