@@ -4,7 +4,7 @@
 FROM docker.io/bitnami/minideb:bookworm
 
 # renovate: datasource=github-tags depName=WordPress/WordPress versioning=semver-coerced
-ARG WORDPRESS_VERSION="7.1.5"
+ARG WORDPRESS_VERSION="7.2"
 ARG DOWNLOADS_URL="downloads.bitnami.com/files/stacksmith"
 ARG TARGETARCH
 ARG BUILD_DATE
