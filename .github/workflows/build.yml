@@ -191,17 +191,21 @@ jobs:
           build-args: |
             APP_VERSION=${{ env.APP_VERSION }}
 
+      - name: Export image to tar
+        run: docker save ${{ env.DOCKER_IMAGE_NAME }}:scan-${{ github.run_id }} -o /tmp/image.tar
+
       - name: Run Trivy vulnerability scan
         uses: aquasecurity/trivy-action@v0.36.0
         with:
-          image-ref: ${{ env.DOCKER_IMAGE_NAME }}:scan-${{ github.run_id }}
+          scan-type: image
+          input: /tmp/image.tar
           format: sarif
           output: trivy-results.sarif
           severity: CRITICAL,HIGH
           ignore-unfixed: true
 
       - name: Upload Trivy results to GitHub Security tab
-        uses: github/codeql-action/upload-sarif@v3
+        uses: github/codeql-action/upload-sarif@v4
         if: always()
         with:
           sarif_file: trivy-results.sarif
